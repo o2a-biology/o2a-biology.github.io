@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O2A Biology check</title>
+<meta name="description" content="Ten questions show you which Biology topics cost you marks. Free, for Cambridge OL and AS.">
+<meta name="theme-color" content="#ff7089">
+<link rel="canonical" href="https://o2a-biology.github.io/">
+<link rel="icon" href="/icon.png" type="image/png"><link rel="apple-touch-icon" href="/icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="O2A">
+<meta property="og:title" content="O2A Biology check"><meta property="og:description" content="Ten questions show you which Biology topics cost you marks. Free, for Cambridge OL and AS.">
+<meta property="og:url" content="https://o2a-biology.github.io/"><meta property="og:image" content="https://o2a-biology.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..1000&display=swap">
+<style>
+/* Plan: the page is an exam answer sheet. Coral = eosin stain and scanner ink, violet = haematoxylin, amber = highlighter on the words that earn marks. */
+:root{color-scheme:light;--ground:#ff7089;--onground:#21124d;--tab:#ff97a9;--paper:#fff;--ink:#21124d;--soft:#5e5185;--line:#ddd5ea;--print:#d63e68;--now:#ffe4ea;--pencil:#36323f;--wrong:#c9143f;--deep:#21124d;--ondeep:#fff;--hi:#ffce45;--onhi:#21124d;--g:max(16px,5vw)}
+:root[data-theme=dark]{color-scheme:dark;--ground:#170d33;--onground:#f7f1ff;--tab:#2d1f58;--paper:#261a4b;--ink:#f7f1ff;--soft:#c0b3e0;--line:#4a3b78;--print:#ff8ea3;--now:#3a2b69;--pencil:#f1eaff;--wrong:#ff9aac;--deep:#ff7089;--ondeep:#170d33}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--ground:#170d33;--onground:#f7f1ff;--tab:#2d1f58;--paper:#261a4b;--ink:#f7f1ff;--soft:#c0b3e0;--line:#4a3b78;--print:#ff8ea3;--now:#3a2b69;--pencil:#f1eaff;--wrong:#ff9aac;--deep:#ff7089;--ondeep:#170d33}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ground);color:var(--onground);font:17px/1.5 "DM Sans","Trebuchet MS",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,ol,ul{margin:0}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+mark{background:var(--hi);color:var(--onhi);padding:.04em .22em;border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.go{display:block;width:100%;min-height:54px;margin-top:18px;padding:10px 18px;border-radius:12px;background:var(--deep);color:var(--ondeep);font-size:18px;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1240px;margin:0 auto;padding:14px var(--g) 0}
+.logo svg{display:block}
+.levels{display:flex;padding:4px;border-radius:14px;background:var(--tab)}
+.levels button{min-width:62px;min-height:44px;border-radius:10px;font-weight:700}
+.levels button[aria-pressed=true]{background:var(--deep);color:var(--ondeep)}
+</style>
+<header class="top">
+<div class="logo" role="img" aria-label="O2A"><svg aria-hidden="true" viewBox="25 -730 1850 930" width="84" height="42.2" style="display:block"><path fill="currentColor" d="M390.8 12Q286 12 206.1 -34Q126.2 -80 80.6 -161.5Q35 -243 35 -350Q35 -457 80.6 -538.5Q126.2 -620 206.1 -666Q286 -712 390.8 -712Q495.7 -712 576.4 -666Q657 -620 702 -538.5Q747 -457 747 -350Q747 -243 702 -161.5Q657 -80 576.4 -34Q495.7 12 390.8 12ZM391 -143Q448 -143 488.5 -168.5Q529 -194 551 -240.5Q573 -287 573 -350Q573 -414 551 -460Q529 -506 488.5 -531.5Q448 -557 391 -557Q335.1 -557 294.2 -531.5Q253.3 -506 231.1 -460Q209 -414 209 -350Q209 -287 231.1 -240.5Q253.3 -194 294.2 -168.5Q335.1 -143 391 -143Z"/><path fill="currentColor" transform="translate(772 150) scale(.62)" d="M27 0V-127Q84.8 -175 141.9 -222Q199 -269 245.7 -315Q292.4 -361 319.7 -405Q347 -449 347 -490Q347 -511 338.8 -529Q330.6 -547 314.3 -557.5Q298 -568 272.8 -568Q246.9 -568 228.1 -555.5Q209.3 -543 199.6 -521.5Q190 -500 190 -471H25Q28 -555 62.5 -608.5Q97 -662 153.8 -687Q210.6 -712 278.9 -712Q360.6 -712 413.3 -682Q466 -652 492 -604Q518 -556 518 -501Q518 -457 503.6 -416.5Q489.3 -376 463.6 -338.5Q437.9 -301 404.5 -266.5Q371 -232 333.9 -200Q296.8 -168 259.5 -139H529V0Z"/><g transform="translate(1108 0)"><path fill="currentColor" d="M5 0 215 -700H501L711 0H530.2L360 -609H356L183.7 0Z"/><path d="M196 -205L330 -80L640 -470" fill="none" stroke="var(--hi)" stroke-width="150"/></g></svg></div>
+<div class="levels" role="group" aria-label="Your level">
+<button type="button" id="level-ol" aria-pressed="true">OL</button>
+<button type="button" id="level-as" aria-pressed="false">AS</button>
+</div>
+</header>
+
+<style>
+main{display:grid;gap:16px;max-width:1240px;margin:0 auto;padding:20px var(--g) 36px}
+h1{font-size:clamp(33px,4.6vw,54px);line-height:1.02;font-weight:900;letter-spacing:-.045em;text-wrap:balance}
+.sub{margin-top:8px;font-size:17px}
+.sheet{display:grid;grid-template-columns:18px repeat(10,minmax(0,1fr));column-gap:3px;margin-top:18px;padding:8px 10px 0;border-radius:4px;background:var(--paper);color:var(--ink);scroll-margin-top:10px}
+.key{display:grid;grid-template-rows:22px repeat(4,18px);align-items:center;font-size:13px;line-height:1;font-weight:600;color:var(--soft)}
+.key::before{content:""}
+.col{display:grid;grid-template-rows:22px repeat(4,18px) 24px 8px;justify-items:center;align-items:center;border-radius:6px 6px 0 0}
+.col[aria-current]{background:var(--now)}
+.n{font-size:14px;line-height:1;font-weight:700}
+.lz{position:relative;display:grid;place-items:center;border:1.5px solid var(--print);border-radius:7px;color:var(--print);font-weight:700;line-height:1}
+.sheet .lz{width:min(100% - 4px,26px);height:13px;font-size:0}
+.lz.on{border-color:var(--pencil)}
+.lz.on::after{content:"";position:absolute;inset:0;background:var(--pencil);-webkit-mask:var(--scribble) center/100% 100% no-repeat;mask:var(--scribble) center/100% 100% no-repeat;--scribble:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 16' preserveAspectRatio='none'%3E%3Cpath d='M3 13L7 3l3 10 4-11 3 12 4-11 3 11 4-10 3 8' fill='none' stroke='%23000' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.lz.answer{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.lz.fresh::after{animation:shade .28s ease-out}
+@keyframes shade{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.pen{display:block;width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.pen.no{stroke:var(--wrong)}
+.pen.fresh path{stroke-dasharray:34;animation:draw .32s .2s ease-out both}
+@keyframes draw{from{stroke-dashoffset:34}to{stroke-dashoffset:0}}
+.topic{display:none}
+.col::after{content:"";grid-row:7;width:62%;height:8px;background:var(--pencil)}
+@media (min-width:900px){
+main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:start;padding-top:34px}
+.sheet{grid-template-columns:minmax(0,1fr);padding:12px 0 12px 14px;margin-top:22px}
+.key{display:none}
+.col{grid-template-columns:26px repeat(4,42px) 24px minmax(0,1fr) 16px;grid-template-rows:38px;column-gap:6px;justify-items:start;border-radius:6px 0 0 6px;padding-left:8px;text-align:left}
+.n{font-size:16px}
+.sheet .lz{width:40px;height:23px;font-size:14px}
+.topic{display:block;font-size:15px;line-height:1.1;font-weight:500}
+.col::after{grid-row:1;grid-column:8;justify-self:end;width:16px;height:9px}
+}
+</style>
+<main>
+<section aria-label="Your answer sheet">
+<h1>Which Biology topic is costing you marks?</h1>
+<p class="sub" id="sub">10 OL questions, about 5 minutes, free.</p>
+<div class="sheet" id="sheet"></div>
+</section>
+
+<style>
+.paper{padding:20px 18px 22px;border-radius:4px;background:var(--paper);color:var(--ink)}
+.count{display:flex;justify-content:space-between;font-size:15px;color:var(--soft)}
+.stem{margin:6px 0 16px;font-size:clamp(20px,2.3vw,26px);line-height:1.25;font-weight:600}
+.stem:focus,.score:focus{outline:none}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:46px minmax(0,1fr) 20px;gap:12px;align-items:center;min-height:56px;padding:9px 12px 9px 10px;border:1.5px solid var(--line);border-radius:12px;text-align:left;line-height:1.3}
+.opt .lz{width:46px;height:28px;border-radius:14px;font-size:15px}
+.opt:not(:disabled):hover{border-color:var(--print)}
+.opt.key-answer{border-color:var(--ink)}
+.opt.quiet{color:var(--soft)}
+.fb{margin-top:18px;padding-top:16px;border-top:2px dashed var(--line);scroll-margin-bottom:16px}
+.fb h2,.paper h3{font-size:20px;line-height:1.2;font-weight:700}
+.fb p{margin-top:4px}
+.fb h3{margin-top:16px;font-size:17px}
+.write{font-size:19px;line-height:1.55}
+.score{font-size:clamp(36px,5vw,56px);line-height:1;font-weight:900;letter-spacing:-.045em}
+.band{margin:10px 0 24px}
+.fix{list-style:none;padding:0;margin-top:4px}
+.fix li{padding:14px 0;border-top:1.5px solid var(--line)}
+.fix li:first-child{border-top:0}
+.fix b{font-size:18px;font-weight:700}
+.fix span{color:var(--soft)}
+.join{margin-top:20px;padding:20px 18px;border-radius:12px;background:var(--now)}
+.join p{margin-top:6px}
+.join ol{margin-top:10px;padding-left:22px}
+.join li+li{margin-top:4px}
+.note{min-height:1.5em;font-weight:600}
+.manual{display:block;width:100%;margin-top:10px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;resize:vertical}
+.manual[hidden]{display:none}
+.more{display:grid;gap:8px;margin-top:16px}
+.more button{min-height:48px;padding:8px 14px;border:1.5px solid var(--line);border-radius:12px;font-weight:600}
+.more button:hover{border-color:var(--print)}
+@media (min-width:600px){.more{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.paper{padding:26px 28px 28px}}
+</style>
+<section class="paper" id="paper" aria-label="Questions"></section>
+</main>
+
+<style>
+footer{max-width:1240px;margin:0 auto;padding:0 var(--g) 40px;font-size:15px}
+footer p{max-width:66ch}
+</style>
+<footer><p>The questions are our own, written for the Cambridge 0610 and 9700 syllabuses. O2A is independent and isn’t affiliated with Cambridge International. Your answers stay on your device.</p></footer>
+
+<script>
+{
+// Settings to change by hand: the Instagram username, the page's public link, and the free lesson dates.
+const IG = 'o2a.education';
+const LINK = 'https://o2a-biology.github.io/';
+const LEVEL = {
+  ol: { name: 'OL', other: 'as', lesson: 'Friday 22 January at 6 pm', over: new Date(2027, 0, 23), exam: '26 April' },
+  as: { name: 'AS', other: 'ol', lesson: 'Friday 22 January at 7:30 pm', over: new Date(2027, 0, 23), exam: '13 May' }
+};
+// Each question: id, topic number, topic, stem, four options, index of the right one, why, model answer. ==word== is highlighted.
+const Q = {
+ol: [
+  { id: 'o1', no: 3, topic: 'Movement into and out of cells',
+    q: 'A strip of potato sits in very salty water for an hour. What happens to it?',
+    a: ['Salt leaves its cells by osmosis, so it goes soft.', 'Water leaves its cells by osmosis, so it goes soft.', 'Water enters its cells by osmosis, so it goes firm.', 'Water leaves its cells by active transport, so it goes soft.'], r: 1,
+    why: 'Osmosis moves water, never salt, and it needs no energy from the cell.',
+    write: 'There is a ==net movement== of water out of the cells, from a ==higher water potential== to a ==lower water potential==, through the ==partially permeable membrane==.' },
+  { id: 'o2', no: 5, topic: 'Enzymes',
+    q: 'An enzyme is boiled, then cooled back to 37 °C. It still doesn’t work. Why?',
+    a: ['The heat killed it, so it can’t react any more.', 'It was used up in the reaction while it was hot.', 'Its active site changed shape, so the substrate doesn’t fit.', 'Its molecules are now moving too slowly to meet the substrate.'], r: 2,
+    why: 'Enzymes are proteins, not living things, so they can’t be killed. Cooling doesn’t bring the shape back.',
+    write: 'The enzyme is ==denatured==. The ==shape of its active site== has changed, so it is no longer ==complementary== to the substrate.' },
+  { id: 'o3', no: 6, topic: 'Plant nutrition',
+    q: 'A plant is kept warm in normal air. You make the light brighter and brighter, until photosynthesis stops getting faster. What is most likely holding it back now?',
+    a: ['The carbon dioxide concentration', 'The light intensity', 'The oxygen concentration', 'The nitrogen concentration'], r: 0,
+    why: 'If more light makes no difference, light isn’t the limit any more. In normal air, carbon dioxide is what runs short.',
+    write: '==Carbon dioxide== is now the ==limiting factor==. It is in ==short supply==, so it limits the rate of photosynthesis.' },
+  { id: 'o4', no: 9, topic: 'Transport in animals',
+    q: 'Which blood vessel brings oxygenated blood back to the heart?',
+    a: ['Pulmonary artery', 'Vena cava', 'Aorta', 'Pulmonary vein'], r: 3,
+    why: 'Veins bring blood back to the heart. Most carry deoxygenated blood, but this one comes from the lungs.',
+    write: 'The ==pulmonary vein== carries ==oxygenated blood== from the ==lungs== to the ==left atrium==.' },
+  { id: 'o5', no: 10, topic: 'Diseases and immunity',
+    q: 'Why can one vaccination protect you for years?',
+    a: ['The antibodies it makes stay in your blood for life.', 'It leaves memory cells, which make antibodies fast next time.', 'It puts ready-made antibodies straight into your blood.', 'It stops the pathogen from ever entering your body.'], r: 1,
+    why: 'Antibodies fade. Memory cells stay, so the next response is faster and stronger.',
+    write: 'The ==antigens== trigger ==lymphocytes== to produce ==antibodies==. ==Memory cells== remain and give ==long-term immunity==.' },
+  { id: 'o6', no: 12, topic: 'Respiration',
+    q: 'Which sentence gets the mark for respiration?',
+    a: ['Reactions in cells that break down nutrient molecules and release energy.', 'Breathing in oxygen and breathing out carbon dioxide.', 'Reactions in cells that use oxygen and water to make energy for the body.', 'Moving air in and out of the lungs so that cells can get energy.'], r: 0,
+    why: 'Breathing isn’t respiration. And energy is released, never made.',
+    write: 'Respiration: ==chemical reactions in cells== that break down ==nutrient molecules== to ==release energy==.' },
+  { id: 'o7', no: 14, topic: 'Coordination and response',
+    q: 'You walk out into the cold. What do the arterioles near your skin do?',
+    a: ['Move deeper into the skin, so less heat is lost.', 'Get wider, so more warm blood reaches the skin.', 'Get narrower, so the blood makes more heat.', 'Get narrower, so less blood flows near the surface.'], r: 3,
+    why: 'Blood vessels never move up or down. They only get wider or narrower.',
+    write: '==Vasoconstriction==: the ==arterioles== narrow, so ==less blood== flows through the ==skin surface capillaries== and less heat is lost.' },
+  { id: 'o8', no: 17, topic: 'Inheritance',
+    q: 'Two tall pea plants, both Tt, are crossed. The first three seedlings are tall. What is the chance that the fourth is short?',
+    a: ['100%, because the ratio has to be 3 to 1', '50%, because both parents carry t', '25%, the same as for every seedling', '0%, because tall is dominant'], r: 2,
+    why: '3 to 1 is what you expect from a large number of offspring. Each seedling is a separate chance.',
+    write: '==Tt × Tt== gives ==TT, Tt, Tt and tt==, so the probability of a short plant (tt) is ==1 in 4== each time.' },
+  { id: 'o9', no: 18, topic: 'Variation and selection',
+    q: 'How do bacteria become resistant to an antibiotic?',
+    a: ['A mutation makes a few resistant, and they survive and reproduce.', 'They slowly get used to the antibiotic after many doses.', 'The antibiotic makes them mutate so that they can survive it.', 'The patient’s body becomes resistant to the antibiotic.'], r: 0,
+    why: 'The mutation is random. The antibiotic doesn’t cause it. It only decides which bacteria survive.',
+    write: 'A random ==mutation== makes some bacteria resistant. They ==survive==, ==reproduce== and ==pass on the allele==, so resistance becomes more common.' },
+  { id: 'o10', no: 19, topic: 'Organisms and their environment',
+    q: 'Why do most food chains have fewer than five trophic levels?',
+    a: ['Top predators eat everything that lives below them.', 'Energy goes back to the producers at every level.', 'Most of the energy is lost between one level and the next.', 'The Sun’s energy can only support a few animals at a time.'], r: 2,
+    why: 'Energy flows one way and is lost along the chain. Nutrients are what get recycled.',
+    write: 'Energy is lost at each level through ==respiration== (as heat), ==movement==, ==excretion== and parts that are ==not eaten==, so too little is left to support another level.' }
+],
+as: [
+  { id: 'a1', no: 1, topic: 'Cell structure',
+    q: 'A mitochondrion is 2 µm long. In a micrograph it measures 40 mm. What is the magnification?',
+    a: ['× 20', '× 2 000', '× 20 000', '× 80 000'], r: 2,
+    why: '40 mm is 40 000 µm. Put both lengths in the same unit before you divide.',
+    write: 'Magnification = ==image size ÷ actual size== = ==40 000 µm== ÷ 2 µm = ==× 20 000==.' },
+  { id: 'a2', no: 2, topic: 'Biological molecules',
+    q: 'What makes cellulose strong enough for plant cell walls?',
+    a: ['Straight chains of β-glucose, linked side by side by hydrogen bonds', 'Branched chains of α-glucose, linked by glycosidic bonds', 'Coiled chains of α-glucose, held in shape by hydrogen bonds', 'Straight chains of β-glucose, linked side by side by peptide bonds'], r: 0,
+    why: 'B is amylopectin or glycogen, and C is amylose. Peptide bonds only join amino acids.',
+    write: 'Every other ==β-glucose== is turned through 180°, so the chains are ==straight==. Many ==hydrogen bonds== between parallel chains form ==microfibrils==.' },
+  { id: 'a3', no: 3, topic: 'Enzymes',
+    q: 'A competitive inhibitor is added to an enzyme. What happens to V<sub>max</sub> and K<sub>m</sub>?',
+    a: ['V<sub>max</sub> falls and K<sub>m</sub> stays the same', 'V<sub>max</sub> and K<sub>m</sub> both fall', 'V<sub>max</sub> rises and K<sub>m</sub> falls', 'V<sub>max</sub> stays the same and K<sub>m</sub> rises'], r: 3,
+    why: 'Enough substrate outcompetes the inhibitor, so V<sub>max</sub> can still be reached. A is the pattern for a non-competitive inhibitor.',
+    write: 'The inhibitor binds to the ==active site==, so a ==higher substrate concentration== is needed to reach ==half V<sub>max</sub>==. K<sub>m</sub> increases.' },
+  { id: 'a4', no: 4, topic: 'Cell membranes and transport',
+    q: 'A plant cell has a water potential of −600 kPa. The solution around it is −400 kPa. What happens?',
+    a: ['Water leaves the cell, because −600 is the higher value.', 'Water enters the cell, because −400 is the higher value.', 'Water leaves the cell, because it moves to the less negative side.', 'Nothing moves, because both values are negative.'], r: 1,
+    why: 'Pure water is 0 kPa, and dissolving anything in it takes the value below zero. Closer to zero is higher.',
+    write: 'Water moves by ==osmosis== from the ==higher (less negative)== water potential to the ==lower (more negative)== one, so it ==enters the cell==.' },
+  { id: 'a5', no: 5, topic: 'The mitotic cell cycle',
+    q: 'What are telomeres for?',
+    a: ['Holding the two sister chromatids together until anaphase', 'Joining the chromosome to the spindle during metaphase', 'Stopping genes being lost from the ends when DNA replicates', 'Winding the DNA around histone proteins in the nucleus'], r: 2,
+    why: 'A and B describe the centromere. A little of the chromosome’s end is lost each time DNA replicates, and telomeres take that loss.',
+    write: 'Telomeres are ==repeated base sequences== at the ==ends of chromosomes==. They ==prevent the loss of genes== when DNA replicates.' },
+  { id: 'a6', no: 6, topic: 'Nucleic acids and protein synthesis',
+    q: 'The template strand of DNA reads TAC GGA. What does the mRNA read?',
+    a: ['AUG CCU', 'ATG CCT', 'UAC GGA', 'AUG GGA'], r: 0,
+    why: 'Pair each base with its partner, and use U wherever DNA would use T.',
+    write: 'mRNA is ==complementary== to the ==template strand==, and ==uracil replaces thymine==.' },
+  { id: 'a7', no: 7, topic: 'Transport in plants',
+    q: 'What moves water up the xylem of a tall tree?',
+    a: ['Root cells pump it up by active transport, which pushes the column.', 'Transpiration pulls it, and cohesion holds the column together.', 'Companion cells load it into the xylem, then pressure moves it up.', 'It flows from source to sink, carrying sucrose up to the leaves.'], r: 1,
+    why: 'C and D describe the phloem. Movement up the xylem is passive, driven by evaporation from the leaves.',
+    write: '==Transpiration== puts the column under ==tension==. ==Hydrogen bonds== between water molecules (==cohesion==) keep it unbroken, and ==adhesion== holds it to the xylem walls.' },
+  { id: 'a8', no: 8, topic: 'Transport in mammals',
+    q: 'Working muscles release more carbon dioxide. What does that do to the oxygen dissociation curve?',
+    a: ['Shifts it left, so haemoglobin releases more oxygen.', 'Shifts it right, so haemoglobin holds on to more oxygen.', 'Nothing, because only oxygen affects haemoglobin.', 'Shifts it right, so haemoglobin releases more oxygen.'], r: 3,
+    why: 'This is the Bohr shift. The muscles that work hardest get the most oxygen.',
+    write: 'At the ==same partial pressure of oxygen==, haemoglobin has a ==lower affinity== for oxygen, so ==more oxygen is released== to the respiring tissue.' },
+  { id: 'a9', no: 10, topic: 'Infectious diseases',
+    q: 'Penicillin kills growing bacteria but does nothing to viruses. Why?',
+    a: ['It stops cross-links forming in the cell wall, and viruses have no cell wall.', 'It destroys the protein coat that bacteria have, and viruses have no protein coat.', 'It blocks the mitochondria inside bacteria, and viruses have no mitochondria.', 'It can’t reach viruses, because antibodies in the blood cover them first.'], r: 0,
+    why: 'Bacteria have no mitochondria, and it’s viruses that have the protein coat.',
+    write: 'Penicillin stops ==cross-links== forming in ==peptidoglycan==, so the wall weakens and the cell ==bursts== as water enters by osmosis. Viruses have ==no cell wall==.' },
+  { id: 'a10', no: 11, topic: 'Immunity',
+    q: 'Why is the second response to the same antigen faster than the first?',
+    a: ['Phagocytes remember the antigen and digest it sooner.', 'The antigen is weaker the second time it enters the body.', 'Memory cells are already there to divide into plasma cells.', 'Antibodies from the first response stay in the blood for life.'], r: 2,
+    why: 'Memory B-cells divide as soon as they meet the antigen, so there is no long wait to find the right cell.',
+    write: '==Memory B-lymphocytes== quickly undergo ==clonal expansion== and become ==plasma cells==, so ==more antibodies== are made in less time.' }
+]
+};
+
+const $ = id => document.getElementById(id);
+const letters = 'ABCD';
+const hi = t => t.replace(/==(.+?)==/g, '<mark>$1</mark>');
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const tick = f => `<svg class="pen${f}" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l6 7L21 4"/></svg>`;
+const cross = f => `<svg class="pen no${f}" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14"/><path d="M19 5L5 19"/></svg>`;
+
+const blank = () => ({ lv: 'ol', at: { ol: 0, as: 0 }, ans: { ol: {}, as: {} } });
+const usable = d => d && LEVEL[d.lv] && d.at && d.ans && d.ans.ol && d.ans.as ? d : null;
+const load = () => { try { return usable(JSON.parse(localStorage.getItem('o2a-check'))); } catch (e) { return null; } };
+const save = () => { try { localStorage.setItem('o2a-check', JSON.stringify(s)); } catch (e) {} };
+let s = blank(), fresh = -1;
+
+const list = () => Q[s.lv];
+const got = q => s.ans[s.lv][q.id];
+const done = () => list().every(q => got(q) !== undefined);
+const right = () => list().filter(q => got(q) === q.r).length;
+
+const drawSheet = () => {
+  const end = s.at[s.lv] >= list().length;
+  $('sheet').innerHTML = '<div class="key" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span></div>' + list().map((q, i) => {
+    const g = got(q), answered = g !== undefined, f = i === fresh ? ' fresh' : '';
+    const label = `Question ${i + 1}` + (answered ? `, ${q.topic}, you chose ${letters[g]}, ${g === q.r ? 'right' : 'wrong'}` : '');
+    return `<button type="button" class="col" id="sheet-${i}" data-go="${i}" aria-label="${label}"${!end && i === s.at[s.lv] ? ' aria-current="step"' : ''}${answered || i === s.at[s.lv] ? '' : ' disabled'}><span class="n">${i + 1}</span>`
+      + [0, 1, 2, 3].map(k => `<span class="lz${g === k ? ' on' + f : ''}${answered && g !== q.r && k === q.r ? ' answer' : ''}">${letters[k]}</span>`).join('')
+      + `<span>${answered ? (g === q.r ? tick(f) : cross(f)) : ''}</span><span class="topic">${answered ? q.topic : ''}</span></button>`;
+  }).join('');
+};
+
+const drawQuestion = () => {
+  const i = s.at[s.lv], q = list()[i], g = got(q), answered = g !== undefined, f = i === fresh ? ' fresh' : '';
+  let h = `<p class="count"><span>Question ${i + 1} of ${list().length}</span><span>[1]</span></p><h2 class="stem" id="stem" tabindex="-1">${q.q}</h2><div class="opts">`
+    + q.a.map((t, k) => `<button type="button" class="opt${answered ? (k === q.r ? ' key-answer' : k === g ? '' : ' quiet') : ''}" id="option-${k}" data-pick="${k}"${answered ? ' disabled' : ''}><span class="lz${g === k ? ' on' + f : ''}">${letters[k]}</span><span>${t}</span><span>${answered && k === q.r ? tick(f) : answered && k === g ? cross(f) : ''}</span></button>`).join('') + '</div>';
+  if (answered) h += `<div class="fb" id="feedback"><div role="status"><h2>${g === q.r ? 'Right.' : `Not this one. The answer is ${letters[q.r]}.`}</h2><p>${q.why}</p></div><h3>Write this in the exam</h3><p class="write">${hi(q.write)}</p><button type="button" class="go" id="next">${done() ? 'See my result' : 'Next question'}</button></div>`;
+  $('paper').innerHTML = h;
+};
+
+const drawResult = () => {
+  const L = LEVEL[s.lv], n = list().length, r = right(), miss = list().filter(q => got(q) !== q.r), late = new Date() >= L.over;
+  const band = r === n ? 'Nothing to fix here. Bring us a question you find hard, and we’ll solve it live.'
+    : r >= 9 ? `You’re losing almost nothing here. Keep it that way until ${L.exam}.`
+    : r >= 6 ? 'The base is good. These topics are where the marks go.'
+    : `These topics are costing you the most, and there’s still time to fix them before ${L.exam}.`;
+  $('paper').innerHTML = `<h2 class="score" id="score" tabindex="-1">${r} out of ${n}</h2><p class="band">${band}</p>`
+    + (miss.length ? `<h3>${miss.length > 1 ? 'Fix these first' : 'Fix this first'}</h3><ul class="fix">${miss.map(q => `<li><b>${q.topic}</b> <span>(topic ${q.no})</span><p>${hi(q.write)}</p></li>`).join('')}</ul>` : '')
+    + `<div class="join"><h3>${miss.length > 1 ? 'Solve them live with Dr Omar and Dr Reem' : miss.length ? 'Solve it live with Dr Omar and Dr Reem' : 'Join Dr Omar and Dr Reem live'}</h3><p>${late ? 'Send us your result and we’ll tell you when the next free lesson is.' : `The free ${L.name} lesson is on ${L.lesson}, on Zoom.`}</p><ol><li>Copy your result.</li><li>Send it to <b>@${IG}</b> on Instagram. We’ll save you a place and send you a free chapter of our notes.</li></ol><button type="button" class="go" id="copy-result">Copy my result</button><p class="note" id="note" role="status"></p><textarea class="manual" id="manual" rows="4" readonly hidden aria-label="Text to copy"></textarea></div>`
+    + `<div class="more">${LINK ? '<button type="button" id="copy-link">Copy the link for a friend</button>' : ''}<button type="button" id="other">Try the ${LEVEL[L.other].name} check</button><button type="button" id="again">Start again</button></div>`;
+};
+
+const draw = () => {
+  $('level-ol').setAttribute('aria-pressed', s.lv === 'ol');
+  $('level-as').setAttribute('aria-pressed', s.lv === 'as');
+  $('sub').textContent = `10 ${LEVEL[s.lv].name} questions, about 5 minutes, free.`;
+  drawSheet();
+  s.at[s.lv] >= list().length ? drawResult() : drawQuestion();
+  fresh = -1;
+};
+
+const pick = k => {
+  const i = s.at[s.lv], q = list()[i];
+  if (!q || got(q) !== undefined || !(k in q.a)) return;
+  s.ans[s.lv][q.id] = k; fresh = i; save(); draw();
+  $('next').focus({ preventScroll: true });
+  $('feedback').scrollIntoView({ block: 'nearest', behavior: calm ? 'auto' : 'smooth' });
+};
+const go = i => {
+  s.at[s.lv] = i; save(); draw();
+  $(i >= list().length ? 'score' : 'stem').focus({ preventScroll: true });
+  $(innerWidth < 900 ? 'sheet' : 'paper').scrollIntoView({ block: innerWidth < 900 ? 'start' : 'nearest', behavior: calm ? 'auto' : 'smooth' });
+};
+const next = () => {
+  const i = s.at[s.lv], open = list().findIndex((q, k) => k > i && got(q) === undefined), first = list().findIndex(q => got(q) === undefined);
+  go(open >= 0 ? open : first >= 0 ? first : list().length);
+};
+const level = lv => { if (s.lv === lv) return; s.lv = lv; save(); draw(); if (location.hash.slice(1) !== lv) location.hash = lv; };
+
+const copy = async (text, ok) => {
+  let done = false;
+  try { await navigator.clipboard.writeText(text); done = true; } catch (e) {}
+  $('manual').hidden = done;
+  if (!done) { $('manual').value = text; $('manual').focus(); $('manual').select(); }
+  $('note').textContent = done ? ok : 'Copy the text in the box below.';
+};
+const resultText = () => {
+  const miss = list().filter(q => got(q) !== q.r).map(q => q.topic);
+  return `O2A Biology check, ${LEVEL[s.lv].name}: ${right()}/${list().length}. ` + (miss.length ? `Topics to fix: ${miss.join(', ')}. ` : '') + 'I’d like a place in the free lesson.';
+};
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b || b.disabled) return;
+  if (b.dataset.pick !== undefined) pick(+b.dataset.pick);
+  else if (b.dataset.go !== undefined) go(+b.dataset.go);
+  else if (b.id === 'next') next();
+  else if (b.id === 'level-ol') level('ol');
+  else if (b.id === 'level-as') level('as');
+  else if (b.id === 'other') { level(LEVEL[s.lv].other); $('sheet').scrollIntoView({ block: 'start' }); }
+  else if (b.id === 'again') { s.ans[s.lv] = {}; go(0); }
+  else if (b.id === 'copy-result') copy(resultText(), `Copied. Now send it to @${IG} on Instagram.`);
+  else if (b.id === 'copy-link') copy(`I got ${right()}/${list().length} in this ${LEVEL[s.lv].name} Biology check. Try it: ${LINK}#${s.lv}`, 'Copied. Paste it to a friend.');
+});
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.target.tagName === 'TEXTAREA') return;
+  const k = 'abcd'.indexOf(e.key.toLowerCase());
+  if (e.key.length === 1 && k >= 0) pick(k);
+});
+const fromHash = () => { const h = location.hash.slice(1); if (LEVEL[h] && h !== s.lv) { s.lv = h; save(); draw(); } };
+addEventListener('hashchange', fromHash);
+
+const start = d => { s = usable(d) || load() || blank(); draw(); fromHash(); };
+start();
+}
+</script>
+</body>
+</html>
